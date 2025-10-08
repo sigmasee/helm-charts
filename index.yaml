@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  customer-workflow-helm:
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2025-10-08T06:50:53.707593497Z"
+    description: A Helm chart for Kubernetes
+    digest: eeed2a5543b8b8640008562b3acb128bbdf3eb8aebf211835ec0736f2b0d7db5
+    name: customer-workflow-helm
+    type: application
+    urls:
+    - https://github.com/sigmasee/helm-charts/releases/download/customer-workflow-helm-0.4.0/customer-workflow-helm-0.4.0.tgz
+    version: 0.4.0
+generated: "2025-10-08T06:50:53.707599639Z"
